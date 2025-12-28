@@ -136,7 +136,9 @@ titanic-survival-analysis/
 │   └── titanic_analysis_report.tex
 │   └── titanic_analysis_report.pdf
 │
-└── README.md
+├── README.md
+│
+└── requirements.txt
 ```
 
 ---
