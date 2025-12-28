@@ -17,11 +17,12 @@
     \vspace{0.3cm}
     {\Large End-to-End Data Analyst Portfolio Project}\\
     \vspace{0.5cm}
-    \textbf{Author: Sagnik}\\
+    \textbf{Author: Sagnik Bhattacharya}\\
     \vspace{0.2cm}
     \textbf{Tools Used: Python, MySQL, Excel}\\
     \vspace{0.5cm}
-    Data Source: Kaggle – Titanic: Machine Learning from Disaster (CC0)
+    Data Source: Kaggle – Titanic Dataset by Yasser H\\
+    \href{https://www.kaggle.com/datasets/yasserh/titanic-dataset}{https://www.kaggle.com/datasets/yasserh/titanic-dataset}
 \end{center}
 
 \newpage
@@ -29,10 +30,10 @@
 % -------------------- INTRODUCTION --------------------
 
 \section{Introduction}
-The Titanic disaster remains one of the most studied maritime tragedies in history. This project applies modern data analysis techniques to examine passenger survival patterns and identify the most influential factors affecting survival outcomes.
+The Titanic disaster remains one of the most extensively studied maritime tragedies in history. This project applies modern data analysis techniques to examine passenger survival patterns and identify the demographic and socio-economic factors that influenced survival outcomes.
 
 \section{Dataset Overview}
-The dataset contains demographic and travel-related information for Titanic passengers, including age, gender, passenger class, fare, family relationships, and embarkation port.
+The dataset contains passenger-level demographic and travel-related attributes, including age, gender, passenger class, fare paid, family relationships, and embarkation port.
 
 \subsection*{Key Variables}
 \begin{itemize}
@@ -48,53 +49,51 @@ The dataset contains demographic and travel-related information for Titanic pass
 \section{Methodology}
 
 \subsection{Data Cleaning (Python)}
-Missing values were handled using median imputation for numerical variables and mode imputation for categorical variables. Feature engineering was performed to create family size, age groups, and isolation indicators.
+Missing numerical values were handled using median imputation, while categorical variables were imputed using the mode. Feature engineering was performed to create age groups, family size indicators, and isolation flags.
 
 \subsection{Database Design (MySQL)}
-A normalized passenger table was created to store cleaned data and support analytical queries. All analysis was conducted using SQL aggregations and conditional logic.
+Cleaned data was loaded into a MySQL database using a normalized schema. SQL queries were used to compute survival rates, perform aggregations, and derive analytical insights.
 
 \subsection{Visualization (Excel)}
-Interactive dashboards were built using pivot tables, KPI cards, and slicers to allow dynamic exploration of survival trends.
+An interactive Excel dashboard was created using pivot tables, slicers, and KPI cards to enable dynamic exploration of survival trends.
 
 % -------------------- ANALYSIS & INSIGHTS --------------------
 
 \section{Analysis and Key Questions}
 
 \subsection{Overall Survival}
-\begin{itemize}
-    \item Overall survival rate was significantly below 50\%, indicating limited evacuation capacity.
-\end{itemize}
+The overall survival rate was significantly below 50\%, indicating limited evacuation capacity during the disaster.
 
 \subsection{Gender-Based Survival}
-Female passengers exhibited dramatically higher survival rates compared to males, consistent with the "women first" evacuation policy.
+Female passengers exhibited substantially higher survival rates compared to male passengers, consistent with historical evacuation protocols.
 
 \begin{center}
     \includegraphics[width=0.8\textwidth]{../assets/survival_by_gender.png}
 \end{center}
 
 \subsection{Passenger Class Impact}
-Survival rates increased with passenger class, highlighting the role of socio-economic privilege.
+Survival probability increased with passenger class, highlighting the influence of socio-economic privilege.
 
 \begin{center}
     \includegraphics[width=0.8\textwidth]{../assets/survival_by_class.png}
 \end{center}
 
 \subsection{Age-Based Patterns}
-Children showed higher survival rates compared to adults, suggesting evacuation prioritization based on age.
+Children showed higher survival rates compared to adults, suggesting prioritization based on age.
 
 \begin{center}
     \includegraphics[width=0.8\textwidth]{../assets/survival_by_age_group.png}
 \end{center}
 
 \subsection{Family and Social Structure}
-Passengers traveling alone were less likely to survive compared to those traveling with family members.
+Passengers traveling alone were less likely to survive than those traveling with family members.
 
 \begin{center}
     \includegraphics[width=0.8\textwidth]{../assets/survival_by_family_status.png}
 \end{center}
 
 \subsection{Fare and Wealth}
-Higher ticket fares correlated positively with survival, reinforcing the influence of economic status.
+Higher fares were positively correlated with survival outcomes, reinforcing the impact of economic status.
 
 \subsection{Embarkation Port}
 Survival rates varied by embarkation port, reflecting differences in passenger demographics.
@@ -102,7 +101,7 @@ Survival rates varied by embarkation port, reflecting differences in passenger d
 % -------------------- DASHBOARD --------------------
 
 \section{Dashboard Overview}
-The Excel dashboard consolidates key metrics and allows stakeholders to interactively filter results.
+The Excel dashboard consolidates key survival metrics and enables interactive filtering by gender, class, and embarkation port.
 
 \begin{center}
     \includegraphics[width=0.95\textwidth]{../assets/excel_dashboard_overview.png}
@@ -112,17 +111,18 @@ The Excel dashboard consolidates key metrics and allows stakeholders to interact
 
 \section{Limitations}
 \begin{itemize}
-    \item Historical data limits causal inference
-    \item Missing cabin data restricted spatial analysis
-    \item No time-series evacuation data available
+    \item Historical observational data limits causal inference
+    \item High missingness in cabin data restricted spatial analysis
+    \item Absence of time-based evacuation records
 \end{itemize}
 
 % -------------------- CONCLUSION --------------------
 
 \section{Conclusion}
-This analysis demonstrates that survival during the Titanic disaster was heavily influenced by gender, class, age, and economic factors. The project showcases an end-to-end analytical workflow using industry-standard tools and best practices.
+This analysis demonstrates that survival during the Titanic disaster was strongly influenced by gender, passenger class, age, and economic factors. The project showcases a complete analytical workflow using industry-standard tools and professional reporting practices.
 
 \section*{Attribution}
-Dataset provided by Kaggle under CC0: Public Domain.
+Dataset provided by Yasser H via Kaggle.  
+Available at: \href{https://www.kaggle.com/datasets/yasserh/titanic-dataset}{https://www.kaggle.com/datasets/yasserh/titanic-dataset}
 
 \end{document}
