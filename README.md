@@ -121,8 +121,10 @@ titanic-survival-analysis/
 │       └── titanic_cleaned.csv
 |
 ├── excel/
-│   └── Titanic_Survival_Analysis_Executive_Dashboard.pptx.xlsx
-│
+│   └── Titanic_Survival_Analysis_Executive_Dashboard.xlsx
+|
+├── presentations/
+│   └── Titanic_Survival_Analysis.pptx
 ├── assets/
 │   ├── excel_dashboard_overview.png
 │   ├── survival_by_age_group.png
